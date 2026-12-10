@@ -41,5 +41,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/whelanh/scidCommunity.git
-        commit: 75b1a70d48f2bbc302bc650b5aa46d068c14794b 
+        commit: 118d9c828eeae21ba0dbf9d30303f4e0ab9e10e7 
         
