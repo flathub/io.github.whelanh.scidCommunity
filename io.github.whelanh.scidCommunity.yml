@@ -50,7 +50,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/whelanh/scidCommunity.git
-        commit: c1049c26a8e3091a2fb7d38263675a971d9a2525
+        commit: 57d6190d60b6ede358e5097835cba4b7f849dd22
       - type: archive
         url: https://github.com/yhirose/cpp-httplib/archive/refs/tags/v0.18.3.tar.gz
         sha256: a0567bcd6c3fe5cef1b329b96245119047f876b49e06cc129a36a7a8dffe173e
@@ -62,8 +62,8 @@ modules:
       # The scid-web page from the release this commit belongs to. Update the
       # version and sha256 with each release (sha256sum the downloaded tarball).
       - type: archive
-        url: https://github.com/whelanh/scidCommunity/releases/download/v5.1.4.93/scid-web-frontend-5.1.4.93.tar.gz
-        sha256: 0817ec2c1e5dd9dd287104ddc0e49d99c1a200a7299529060ff0ead75b016440
+        url: https://github.com/whelanh/scidCommunity/releases/download/v5.1.4.94/scid-web-frontend-5.1.4.94.tar.gz
+        sha256: 3b393845c0779c7ff07a0af7f5167fa0ba42cfa0c6332257e6bee1340573d07d
         dest: web/dist
         strip-components: 0
         
